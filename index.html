@@ -83,12 +83,12 @@
     word-break: keep-all; overflow-wrap: break-word;
   }
 
-  /* 한 화면 레이아웃: 사진 칸이 남는 높이만큼 자동으로 줄었다 늘었다 함 */
+  /* 한 화면 레이아웃: 사진은 원래 비율(폭 꽉 채움) 크기가 기본.
+     높이가 모자라면 사진만 줄어들고, 남으면 각 칸 사이 간격이 똑같이 늘어남 */
   .page {
     max-width: 480px; margin: 0 auto;
     height: 100vh; height: 100dvh;
-    display: grid;
-    grid-template-rows: auto auto auto minmax(7.5rem, 1fr) auto;
+    display: flex; flex-direction: column; justify-content: space-between;
     gap: .667rem;
     padding: calc(.833rem + env(safe-area-inset-top)) 16px calc(.667rem + env(safe-area-inset-bottom));
   }
@@ -157,7 +157,12 @@
   .goal strong { margin-right: .333rem; }
 
   /* 사진: 남은 공간 안에서 비율을 유지하며 최대한 크게 */
-  .photo { position: relative; min-height: 0; }
+  .page > * { flex-shrink: 0; }
+  .photo {
+    position: relative; min-height: 7.5rem;
+    /* 기본 높이 = 사진 폭(화면 폭 - 양옆 여백 32px) × 720/1280 */
+    flex: 0 1 calc((min(100vw, 480px) - 32px) * 0.5625);
+  }
   .photo img {
     position: absolute; inset: 0; margin: auto;
     width: auto; height: auto;
@@ -236,10 +241,10 @@
     </div>
 
     <div class="goal">
-      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></div>
-      <p data-lang="ko"><strong>신속하게</strong>최적의 경로로 시간을 아껴 드립니다</p>
-      <p data-lang="es"><strong>Rapidez</strong>Elijo la mejor ruta para usted</p>
-      <p data-lang="gn"><strong>Pya'e</strong>Aheka tape iporãvéva ndéve</p>
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="5" r="2.2"/><path d="M8.2 19h8.3a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7h8.3"/></svg></div>
+      <p data-lang="ko"><strong>정중하게</strong>원하시는 길을 먼저 여쭙겠습니다</p>
+      <p data-lang="es"><strong>Respeto</strong>Le pregunto qué ruta prefiere</p>
+      <p data-lang="gn"><strong>Ñemomba'e</strong>Aporandu mba'e tapépa reipota</p>
     </div>
 
     <div class="goal">
