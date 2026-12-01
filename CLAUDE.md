@@ -46,6 +46,7 @@
 ## QR 스티커 (차량 부착용)
 
 - `qr/bolt-qr-sticker.png` — **인쇄용 완성본** (2000×2440px). 권장 인쇄 크기 폭 8~10cm
+- `qr/bolt-QR-sticker.jpg` — 사용자가 직접 만든 JPG 사본 (PNG와 같은 내용). **사용자 파일이므로 지우지 말 것**
 - `qr/qr-sticker.html` — 스티커 디자인 원본. 문구·주소를 바꾸면 이 파일을 고친 뒤 PNG를 다시 만듦
   - 다시 만들기: Edge headless로 창 500×610, `--force-device-scale-factor=4` 스크린샷 → `qr/bolt-qr-sticker.png`
 - `qr/bolt-logo.png` — QR 가운데 Bolt 로고 (흰색, 투명 배경).
