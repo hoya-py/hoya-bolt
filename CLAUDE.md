@@ -38,7 +38,7 @@
 ## 앞으로 할 수 있는 일 (아이디어)
 
 - 과라니어 원어민 검토 후 수정
-- 페이지를 웹에 올려 승객용 주소 만들기 → QR 코드 다시 추가
+- 웹 주소가 생겼으므로 QR 코드 다시 추가 가능
 - 큰 화면 한국어에서 사진 위아래 빈 공간을 줄이도록 글자 크기 조정 (선택)
 
 ## 작업 방식 메모
@@ -46,3 +46,10 @@
 - 사용자는 Claude Code 입문자. 설명은 한국어로 쉽게
 - 화면 확인은 Edge headless로 여러 휴대폰 크기의 iframe을 띄워 스크린샷으로 검증해 왔음
 - 변경 후에는 git에 커밋해 버전 기록을 남길 것
+
+## 웹 공개 (GitHub Pages)
+
+- 공개 주소: **https://hoya-py.github.io/hoya-bolt/**
+- 저장소: https://github.com/hoya-py/hoya-bolt (공개 저장소, `main` 브랜치 루트를 그대로 배포)
+- GitHub 계정: `hoya-py`. GitHub CLI 위치: `C:\Program Files\GitHub CLI\gh.exe` (PATH에 없을 수 있음)
+- **수정 반영 방법**: 파일 수정 → `git commit` → `git push` 하면 1~2분 뒤 같은 주소에 자동 반영
