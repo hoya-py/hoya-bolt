@@ -7,7 +7,7 @@
 
 세 파일은 항상 같은 폴더에 있어야 한다.
 
-- `hoya-kim.html` — 페이지 본체 (HTML·CSS·JS 한 파일, 외부 라이브러리 없음, 구글 폰트만 사용)
+- `index.html` — 페이지 본체 (HTML·CSS·JS 한 파일, 외부 라이브러리 없음, 구글 폰트만 사용)
 - `hoya-kim-photo.jpg` — 상단 원형 프로필 사진
 - `hoya-kim-bolt.jpg` — 하단 Bolt 차량 홍보 사진 (1280×853)
 
